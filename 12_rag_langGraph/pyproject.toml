@@ -1,0 +1,30 @@
+[project]
+name = "langgraph-rag-chatbot"
+version = "0.1.0"
+description = "A Gemini and LangGraph PDF RAG chatbot with calculator and stock tools"
+requires-python = ">=3.12,<3.16"
+dependencies = [
+    "ddgs>=9,<10",
+    "faiss-cpu>=1.12,<2",
+    "langchain-community>=0.4,<1",
+    "langchain-core>=1.3,<2",
+    "langchain-google-genai>=4,<5",
+    "langchain-text-splitters>=1,<2",
+    "langgraph>=1.1,<2",
+    "pypdf>=6,<7",
+    "python-dotenv>=1,<2",
+    "requests>=2.32,<3",
+    "streamlit>=1.55,<2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["app", "rag"]
