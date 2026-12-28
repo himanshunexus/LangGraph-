@@ -16,6 +16,13 @@ This workspace is arranged from introductory concepts to complete chat apps.
 10. **Manim MCP** — render constrained linear-transformation animations in [09_manim](./09_manim/).
 11. **MCP chatbot** — combine local math, expenses, calendar, Gemini, and Streamlit in [10_mcp_chatboat](./10_mcp_chatboat/).
 12. **LangGraph MCP client** — connect a LangGraph tool loop to local and remote MCP servers in [11_mcp_client](./11_mcp_client/).
+13. **RAG chatbot** — ask questions about uploaded PDFs with Gemini embeddings, FAISS, and LangGraph in [12_rag_langGraph](./12_rag_langGraph/).
+14. **Human-in-the-Loop** — pause LangGraph for question and tool-action approval with Gemini in [13_hitl](./13_hitl/).
+15. **Subgraphs** — compare isolated-state and shared-state translation subgraphs using Gemini in [14_subgraph](./14_subgraph/).
+16. **Short-term memory** — explore threads, PostgreSQL checkpoints, trimming, deletion, and summarization in [15_shortTerm_memory](./15_shortTerm_memory/).
+17. **Long-term memory** — save user facts across threads with LangGraph stores, Gemini, and PostgreSQL in [16_longTermMemory](./16_longTermMemory/).
+18. **Blog writing agent** — plan articles, research with Tavily, draft sections in parallel, and assemble Markdown with a LangGraph reducer subgraph in [17_blog_agent](./17_blog_agent/).
+19. **Corrective RAG** — grade retrieved PDF chunks, rewrite uncertain queries, refine evidence, and answer with Gemini/Tavily in [18_crag](./18_crag/).
 
 ## Workspace files
 
