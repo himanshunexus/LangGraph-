@@ -1,0 +1,15 @@
+langgraph
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-tavily
+python-dotenv
+pydantic>=2
+faiss-cpu
+pypdf
+httpx
+requests
+reportlab
+streamlit
+pytest
